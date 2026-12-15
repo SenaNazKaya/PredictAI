@@ -1,0 +1,79 @@
+{
+  "winner": "GRU",
+  "selection": "Lowest eligible CV RMSE",
+  "criteria": ">=2% RMSE, >=2 folds, NASA no worse",
+  "candidates": {
+    "control": {
+      "arch": "hybrid",
+      "window": 30,
+      "cap": 125,
+      "epochs": 9,
+      "lr": "constant",
+      "drop": 0.2
+    },
+    "cosine": {
+      "arch": "hybrid",
+      "window": 30,
+      "cap": 125,
+      "epochs": 9,
+      "lr": "cosine",
+      "drop": 0.2
+    },
+    "window50": {
+      "arch": "hybrid",
+      "window": 50,
+      "cap": 125,
+      "epochs": 9,
+      "lr": "constant",
+      "drop": 0.2
+    },
+    "cap150": {
+      "arch": "hybrid",
+      "window": 30,
+      "cap": 150,
+      "epochs": 9,
+      "lr": "constant",
+      "drop": 0.2
+    },
+    "short3": {
+      "arch": "hybrid",
+      "window": 30,
+      "cap": 125,
+      "epochs": 3,
+      "lr": "constant",
+      "drop": 0.2
+    },
+    "cosine18": {
+      "arch": "hybrid",
+      "window": 30,
+      "cap": 125,
+      "epochs": 18,
+      "lr": "cosine",
+      "drop": 0.2
+    },
+    "compact": {
+      "arch": "compact",
+      "window": 30,
+      "cap": 125,
+      "epochs": 9,
+      "lr": "constant",
+      "drop": 0.35
+    },
+    "LSTM": {
+      "arch": "LSTM",
+      "window": 30,
+      "cap": 125,
+      "epochs": 9,
+      "lr": "constant",
+      "drop": 0.2
+    },
+    "GRU": {
+      "arch": "GRU",
+      "window": 30,
+      "cap": 125,
+      "epochs": 9,
+      "lr": "constant",
+      "drop": 0.2
+    }
+  }
+}
